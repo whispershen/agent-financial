@@ -1,0 +1,10 @@
+{
+  "vector_store_dir": "./vector_store",
+  "collection_name": "company_reports",
+  "embedding_model": "bge-m3",
+  "llm_model": "智谱glm-4-flash",
+  "ollama_url": "http://localhost:11434",
+  "chunk_size": 500,
+  "documents_count": 40,
+  "chunks_count": 225
+}

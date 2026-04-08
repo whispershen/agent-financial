@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+.ruff_cache/
+*.log
+financial_data.db
+.env
+*.np
+ripgrep*
+.ai_completion/
+node_modules/
